@@ -100,7 +100,7 @@ Allí se describen las fases del proceso ETL, las decisiones de limpieza de dato
 
 ## 🧾 Licencia y Uso Académico
 
-Este material se distribuye con fines **educativos y académicos**, como parte del programa *BCP Data Analytics (DANL)*.  
+Material con fines **educativos y académicos**, como parte del programa *BCP Data Analytics (DANL)*.  
 NO se autoriza su reproducción parcial o total.
 
 ---
